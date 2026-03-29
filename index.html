@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Expense Tracker</title>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Expense Tracker</h1>
+
+        <div class="displayField">
+            <div class="card main">
+                <div class="label">Баланс</div>
+                <div class="amount mainBalance">0 руб.</div>
+            </div>
+            <div class="card income">
+                <div class="label">Доходы</div>
+                <div class="amount incomeBalance">0 руб.</div>
+            </div>
+            <div class="card expense">
+                <div class="label">Расходы</div>
+                <div class="amount expenseBalance">0 руб.</div>
+            </div>
+        </div>
+
+        <div class="formField">
+            <div class="form">
+                <h2 class="titleCard">Новая запись</h2>
+                <p class="description">Сумма</p>
+                <input type="number" name="sum" id="sum" class="inputInfo">
+                <p class="description">Описание</p>
+                <input type="text" class="inputInfo" id="description">
+                <p class="description">Категория</p>
+                <select name="" id="category" class="inputInfo">
+                    <option value="Зарплата">💼 Зарплата</option>
+                    <option value="Продукты">🍔 Продукты</option>
+                    <option value="Жильё">🏠 Жильё</option>
+                    <option value="Развлечения">🎮 Развлечения</option>
+                    <option value="Еда">🍔 Еда</option>
+                    <option value="Прочее">💼 Прочее</option>
+                </select>
+                <p class="description">Тип</p>
+                <div class="btnField">
+                    <button class="btn" data-type="income">↑ Доход</button>
+                    <button class="btn" data-type="expense">↓ Расход</button>
+                </div>
+                <button class="add">Добавить запись</button>
+            </div>
+            
+            <div class="fieldList">
+                <div class="filterBar">
+                    <h2 class="titleCard">Записи</h2>
+                    <div class="balance">
+                        <div class="balanceBtn" data-type="all">Все</div>
+                        <div class="balanceBtn" data-type="income">Доходы</div>
+                        <div class="balanceBtn" data-type="expense">Расходы</div>
+                    </div>
+                </div>
+                
+                <div class="history"></div>
+
+            </div>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
